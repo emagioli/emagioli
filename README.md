@@ -1,44 +1,39 @@
-# Welcome! I’m Enzo Magioli, it's nice to see you here!
+# Enzo Magioli
 
-<img align="left" alt="drawing" height="150" style="border-radius:30px;" src="Assets/profile-dev.jpg" />
+Mathematics lecturer, Computer Science MSc student and Data Science undergraduate.
 
-👀 Mathematics graduate from [UFF](https://www.uff.br/) and Data Science undergrad at [UFMS](https://www.ufms.br/) with a passion for numbers and analysis.
+I work at the intersection of mathematics, computing and education, with a research focus on speech processing and voice biometrics. I also build tools for data analysis, scientific research and learning.
 
-🎮 When I'm not crunching data, you can find me immersed in video games, strumming away on instruments, or sharing knowledge through teaching.
+## Core focus
 
-💻 Proficient in Python programming, I work as a Data Analyst using tools like Power BI, SQL, and various data-related technologies.
+- Speech processing, phonetics and voice biometrics, with an emphasis on replay attack detection.
+- Data science, machine learning and scientific computing.
+- Educational technology and mathematics learning.
+- Software development, data visualization and workflow automation.
 
-<!--
-<div align="center">
-  <a href="https://github.com/emagioli">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=emagioli&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
-  <img width="400em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emagioli&layout=compact&langs_count=7&theme=synthwave"/>
-</div>
- -->
- 
- ##
- <div style="display: inline_block"><be>
-  
-  <!--<img align="center" alt="Enzo-Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />-->
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Python" width="40" src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg" /></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Jupyter" width="40" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg"/></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Pandas" width="40" src="https://upload.wikimedia.org/wikipedia/commons/2/22/Pandas_mark.svg" /></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Seaborn" width="40" src="https://seaborn.pydata.org/_images/logo-tall-lightbg.svg" />
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-PowerBI" width="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" /></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Excel" height="30" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg"></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-GCP" width="40" src="https://cdn.worldvectorlogo.com/logos/google-cloud-1.svg"></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-BigQuery" width="40" src="https://cdn.worldvectorlogo.com/logos/google-bigquery-logo-1.svg"/></a>
-  <a href="https://github.com/emagioli"><img align="center" alt="Enzo-Looker" height="30" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Looker.svg" /></a>
-  
-</div>
+## Stack & toolbox
 
- ##
- 
- <div> 
-  <a href="https://www.linkedin.com/in/enzo-magioli/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-  <a href = "mailto:enzomagioli.pro@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
-<!---
-emagioli/emagioli is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Programming & scientific computing
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+### Speech & phonetics
+
+![Praat](https://img.shields.io/badge/Praat-475569?style=flat-square)
+![Montreal Forced Aligner](https://img.shields.io/badge/Montreal%20Forced%20Aligner-475569?style=flat-square)
+![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=white)
+
+## Academic background
+
+- **MSc in Computer Science** — Universidade Federal Fluminense (UFF), ongoing.
+- **BSc in Data Science** — Universidade Federal de Mato Grosso do Sul (UFMS), ongoing.
+- **Licentiate Degree in Mathematics** — Universidade Federal Fluminense (UFF).
+
+## Professional background
+
+- Mathematics lecturer at Instituto Federal Fluminense (IFF).
+- Experience in data analysis, business intelligence and process automation.
